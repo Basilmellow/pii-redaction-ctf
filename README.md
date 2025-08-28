@@ -10,7 +10,7 @@ The goal of the task was to detect sensitive information (PII) in a dataset and 
 
 How to Use
 1. Make sure you have **Python 3.x** installed.  
-2. Keep `detector_mohamed_basil.py` and `iscp_pii_dataset.csv` in the same folder.  
+2. Keep `detector_mohamed_basil.py` and `iscp_pii_dataset_-_Sheet1.csv` in the same folder.  
 3. Run the script from your terminal:  
    ```bash
    python3 detector_mohamed_basil.py  iscp_pii_dataset_-_Sheet1.csv
